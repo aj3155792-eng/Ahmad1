@@ -1,0 +1,191 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI;
+}
+
+body{
+background:#f5f7fa;
+}
+
+.navbar{
+background:#0f172a;
+padding:20px 80px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo{
+color:white;
+font-size:28px;
+font-weight:bold;
+}
+
+.navbar ul{
+display:flex;
+list-style:none;
+}
+
+.navbar li{
+margin-left:25px;
+}
+
+.navbar a{
+color:white;
+text-decoration:none;
+}
+
+.banner{
+height:60vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+background:linear-gradient(
+rgba(0,0,0,.6),
+rgba(0,0,0,.6)),
+url("https://images.unsplash.com/photo-1520607162513-77705c0f0d4a");
+background-size:cover;
+color:white;
+text-align:center;
+}
+
+.banner h1{
+font-size:60px;
+margin-bottom:20px;
+}
+
+.banner p{
+font-size:22px;
+}
+
+.company{
+padding:100px;
+text-align:center;
+}
+
+.company h2{
+font-size:42px;
+margin-bottom:25px;
+}
+
+.company p{
+font-size:20px;
+line-height:35px;
+max-width:1000px;
+margin:auto;
+}
+
+.mission{
+padding:80px;
+display:flex;
+justify-content:center;
+gap:40px;
+}
+
+.box{
+width:400px;
+background:white;
+padding:40px;
+border-radius:15px;
+text-align:center;
+box-shadow:0 0 20px rgba(0,0,0,.1);
+}
+
+.box i{
+font-size:50px;
+color:#2563eb;
+margin-bottom:20px;
+}
+
+.team{
+padding:100px;
+background:white;
+}
+
+.team h2{
+text-align:center;
+font-size:45px;
+margin-bottom:50px;
+}
+
+.team-container{
+display:flex;
+justify-content:center;
+gap:30px;
+}
+
+.member{
+text-align:center;
+}
+
+.member img{
+width:250px;
+height:250px;
+border-radius:50%;
+}
+
+.member h3{
+margin-top:20px;
+}
+
+.achievements{
+background:#0f172a;
+padding:100px;
+color:white;
+text-align:center;
+}
+
+.achievements h2{
+font-size:45px;
+margin-bottom:50px;
+}
+
+.stats{
+display:flex;
+justify-content:center;
+gap:50px;
+}
+
+.stats h3{
+font-size:50px;
+}
+
+.stats p{
+font-size:20px;
+}
+
+footer{
+background:#020617;
+color:white;
+text-align:center;
+padding:40px;
+}
+
+@media(max-width:768px){
+
+.navbar{
+flex-direction:column;
+}
+
+.team-container{
+flex-direction:column;
+align-items:center;
+}
+
+.mission{
+flex-direction:column;
+align-items:center;
+}
+
+.stats{
+flex-direction:column;
+}
+
+.banner h1{
+font-size:40px;
+}
+
+}

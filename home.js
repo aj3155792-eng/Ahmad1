@@ -1,0 +1,40 @@
+const darkBtn = document.getElementById("darkBtn");
+
+darkBtn.addEventListener("click",()=>{
+
+document.body.classList.toggle("dark");
+
+});
+
+window.addEventListener("scroll",()=>{
+
+const cards=document.querySelectorAll(".card");
+
+cards.forEach(card=>{
+
+let position=card.getBoundingClientRect().top;
+
+let screen=window.innerHeight;
+
+if(position < screen-100){
+
+card.style.opacity="1";
+card.style.transform="translateY(0px)";
+
+}
+
+});
+
+});
+
+const cards=document.querySelectorAll(".card");
+
+cards.forEach(card=>{
+
+card.style.opacity="0";
+
+card.style.transform="translateY(80px)";
+
+card.style.transition=".7s";
+
+});
